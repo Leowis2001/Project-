@@ -1,0 +1,227 @@
+.Main1 img { height: 400px;
+    width: 350px;
+    display: block;   
+    margin: auto;
+    border-bottom-right-radius: 25%;
+    border-top-left-radius: 25%;
+ }
+#mytext { 
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+    padding: 5px;
+}
+.Index-body { 
+background-image: url(background\ img.jpg);
+background-size: 650px;
+ }
+
+#header {
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+    padding: 5px;  
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.container h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.firstpj {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+}
+.firstpj img {
+    height: 400px;
+    width: 350px;
+    padding: 25px;
+    border-radius: 25%;
+    margin: 10px;
+}
+.secondpj {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+}
+.secondpj img {
+    height: 400px;
+    width: 350px;
+    padding: 25px;
+    border-radius: 25%;
+    margin: 10px;
+}
+.thirdpj{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+}
+.thirdpj img {
+    height: 400px;
+    width: 350px;
+    padding: 25px;
+    border-radius: 25%;
+    margin: 10px;
+}
+.fourthpj {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+}
+.fourthpj img {
+    height: 400px;
+    width: 350px;
+    padding: 25px;
+    border-radius: 25%;
+    margin: 10px;
+}
+.topnav{
+background-color: rgb(121, 121, 121);
+overflow: hidden;
+margin: 10px;
+display: inline-flex;
+border-radius: 60px;
+}
+.topnav a{
+    float: left;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration:none;
+    font-size: 17px;
+}
+.topnav a:hover{
+    background-color: #ddd;
+    color: black;
+}
+.topnav a.active{
+    background-color: rgb(88, 88, 88);
+    color: white;
+    
+}
+ul {
+    list-style-type: none;
+    overflow: hidden;
+    background-color: rgb(212, 221, 220);
+    border-radius: 20%;
+    transition: background-color 0.7s ease 0.1s;
+}
+ul :hover{
+    background-color: rgb(222, 226, 230);
+}
+.pjul {
+    list-style-type: none;
+    overflow: hidden;
+    background-color: rgba(250, 227, 165, 0.808);
+    border-radius: 20%;
+    transition: background-color 0.7s ease 0.1s;
+}
+.pjul :hover{
+    background-color: rgb(226, 226, 186);
+}
+a {
+    text-decoration: none;
+    display: block;
+    padding: 14px 16px;
+    color: black;
+    float: left;
+}
+.project-body {
+    background-image: url(BackgroundPJ.jpg);
+    background-size: cover;
+}
+.Aboutme-body {
+    background-image: url(background\ img.jpg);
+background-size: 650px;
+}
+.container-aboutme {
+    display: grid;
+    grid-template-rows: 100px 300px 100px;
+    grid-template-columns: 1fr 4fr;
+    gap: 15px;
+}
+.header {
+    grid-column: 1/-1;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+.content {
+    grid-column: 1/-1;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 17px;
+}
+.image {
+    grid-column: 1/-1;
+}
+.header img{
+    height: 300px;
+    width: 500px;
+    padding-top: 200px;
+}
+@media (max-width: 700px){
+    .Navbar {
+        display: grid;
+        grid-template-columns: 1fr;
+        text-align: center;
+        row-gap: 10px;
+    }
+    .navbar li {
+        margin: 5px 0;
+    }
+}
+.contact { 
+background-image: url(background\ img.jpg);
+background-size: 650px;
+ }
+.header {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.contactlinks :hover {
+    background-color: rgb(155, 250, 218);
+}
+.socialmedia{ 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.contactlinks{
+    padding: 14px 16px;
+    display: inline-flex;   
+    gap: 10px;
+    transition: background-color 0.7s ease 0.1s;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: lightgray;
+}
+ .topnav1{  
+background-color: rgb(255, 206, 160);
+overflow: hidden;
+margin: 10px;
+display: inline-flex;
+border-radius: 60px;
+}
+.topnav a{
+    float: left;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration:none;
+    font-size: 17px;
+}
+.topnav1 a:hover{
+    background-color: #ddd;
+    color: black;
+}
+.topnav1 a.active{
+    background-color: rgb(243, 228, 159);
+    color: white;
+}
